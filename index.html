@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visit Taniti | Tourism Prototype</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Visit Taniti home">
+        <span class="brand-mark">T</span>
+        <span>
+          <strong>Visit Taniti</strong>
+          <small>Plan your island trip</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#things">Things to Do</a></li>
+        <li><a href="#stay">Where to Stay</a></li>
+        <li><a href="#transportation">Transportation</a></li>
+        <li><a href="#food">Food</a></li>
+        <li><a href="#faq">FAQs</a></li>
+        <li><a class="nav-cta" href="#book">Book</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">Small island, simple planning</p>
+        <h1>Explore beaches, rainforest, and volcano views in Taniti.</h1>
+        <p class="hero-copy">
+          Build a trip around Taniti City, Merriton Landing, Yellow Leaf Bay, outdoor adventures, local dining, and easy transportation options.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#planner">Start Planning</a>
+          <a class="button secondary" href="#things">Explore Activities</a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Trip planning highlights">
+        <h2>Quick Trip Snapshot</h2>
+        <div class="snapshot-grid">
+          <div>
+            <strong>5-7 days</strong>
+            <span>common vacation length</span>
+          </div>
+          <div>
+            <strong>Hotels</strong>
+            <span>popular lodging choice</span>
+          </div>
+          <div>
+            <strong>Air arrival</strong>
+            <span>primary travel method</span>
+          </div>
+          <div>
+            <strong>Activities</strong>
+            <span>beach, rainforest, volcano</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section quick-actions" aria-labelledby="quickActionsTitle">
+      <div class="section-heading compact">
+        <p class="eyebrow">Most used actions</p>
+        <h2 id="quickActionsTitle">What do you need first?</h2>
+      </div>
+      <div class="action-grid">
+        <a href="#things" class="action-card">
+          <span>🏝️</span>
+          <strong>Find activities</strong>
+          <small>Beaches, tours, rainforest, volcano</small>
+        </a>
+        <a href="#stay" class="action-card">
+          <span>🏨</span>
+          <strong>Choose lodging</strong>
+          <small>Hotels, resort, B&Bs, hostel</small>
+        </a>
+        <a href="#transportation" class="action-card">
+          <span>🚕</span>
+          <strong>Get around</strong>
+          <small>Bus, taxi, rental car, bikes</small>
+        </a>
+        <a href="#faq" class="action-card">
+          <span>ℹ️</span>
+          <strong>Travel basics</strong>
+          <small>Currency, safety, outlets, hospital</small>
+        </a>
+      </div>
+    </section>
+
+    <section class="section planner-section" id="planner" aria-labelledby="plannerTitle">
+      <div class="section-heading">
+        <p class="eyebrow">Interactive prototype feature</p>
+        <h2 id="plannerTitle">Build a simple trip plan</h2>
+        <p>Answer three quick questions to receive a sample itinerary. This helps testers evaluate whether the website provides useful planning support.</p>
+      </div>
+
+      <div class="planner-card">
+        <form id="tripPlanner" class="planner-form">
+          <label>
+            Traveler type
+            <select id="travelerType" name="travelerType">
+              <option value="family">Family vacation</option>
+              <option value="couple">Couple or honeymoon</option>
+              <option value="adventure">Adventure traveler</option>
+              <option value="business">Business traveler</option>
+            </select>
+          </label>
+          <label>
+            Length of stay
+            <select id="stayLength" name="stayLength">
+              <option value="short">2-3 days</option>
+              <option value="standard" selected>5-7 days</option>
+              <option value="long">10+ days</option>
+            </select>
+          </label>
+          <label>
+            Primary interest
+            <select id="primaryInterest" name="primaryInterest">
+              <option value="beach">Beaches and relaxation</option>
+              <option value="nature">Rainforest and volcano</option>
+              <option value="culture">Culture and local food</option>
+              <option value="mixed" selected>Mix of everything</option>
+            </select>
+          </label>
+          <button class="button primary" type="submit">Generate Plan</button>
+        </form>
+        <div class="planner-result" id="plannerResult" aria-live="polite">
+          <h3>Your suggested plan will appear here.</h3>
+          <p>Use this tool to confirm whether visitors can quickly understand where to go and what to do.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="things" aria-labelledby="thingsTitle">
+      <div class="section-heading">
+        <p class="eyebrow">Explore Taniti</p>
+        <h2 id="thingsTitle">Things to do</h2>
+        <p>Filter activities by interest, then select “View details” to open the prototype details panel.</p>
+      </div>
+
+      <div class="toolbar" aria-label="Activity filters">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="outdoor">Outdoor</button>
+        <button class="chip" data-filter="family">Family</button>
+        <button class="chip" data-filter="nightlife">Nightlife</button>
+        <button class="chip" data-filter="culture">Culture</button>
+      </div>
+
+      <div class="card-grid" id="activityGrid">
+        <article class="info-card" data-category="outdoor family">
+          <span class="card-icon">🏖️</span>
+          <h3>Yellow Leaf Bay Beaches</h3>
+          <p>Relax near Taniti City and explore the white sandy beaches around the bay.</p>
+          <button class="text-button detail-button" data-title="Yellow Leaf Bay Beaches" data-detail="Best for first-time visitors, families, and travelers who want easy beach access near Taniti City.">View details</button>
+        </article>
+        <article class="info-card" data-category="outdoor family">
+          <span class="card-icon">🌋</span>
+          <h3>Volcano Visit</h3>
+          <p>Plan a guided visit to Taniti’s active volcano and mountain interior.</p>
+          <button class="text-button detail-button" data-title="Volcano Visit" data-detail="Recommended for visitors who want a memorable nature activity. Include safety details, tour times, and booking links in the final design.">View details</button>
+        </article>
+        <article class="info-card" data-category="outdoor family">
+          <span class="card-icon">🌿</span>
+          <h3>Rainforest Hikes</h3>
+          <p>Explore tropical rainforest trails with hiking and sightseeing options.</p>
+          <button class="text-button detail-button" data-title="Rainforest Hikes" data-detail="Useful for outdoor travelers. The final version should include difficulty level, duration, and transportation options.">View details</button>
+        </article>
+        <article class="info-card" data-category="outdoor family">
+          <span class="card-icon">🤿</span>
+          <h3>Snorkeling</h3>
+          <p>Find guided snorkeling options for beach-focused visitors.</p>
+          <button class="text-button detail-button" data-title="Snorkeling" data-detail="Add equipment rental information, booking options, and family-friendly notes in the final site.">View details</button>
+        </article>
+        <article class="info-card" data-category="outdoor">
+          <span class="card-icon">🪂</span>
+          <h3>Rainforest Zip-lining</h3>
+          <p>Add adventure to the trip with zip-lining in the rainforest.</p>
+          <button class="text-button detail-button" data-title="Rainforest Zip-lining" data-detail="Best for adventure travelers. Final design should include age, safety, and reservation information.">View details</button>
+        </article>
+        <article class="info-card" data-category="culture family">
+          <span class="card-icon">🏛️</span>
+          <h3>Local History Museum</h3>
+          <p>Learn about Taniti’s local history, architecture, and culture.</p>
+          <button class="text-button detail-button" data-title="Local History Museum" data-detail="Good for families and culture-focused travelers. Add holiday closure warnings and hours in the final version.">View details</button>
+        </article>
+        <article class="info-card" data-category="outdoor">
+          <span class="card-icon">🚁</span>
+          <h3>Helicopter Rides</h3>
+          <p>View the island, beaches, rainforest, and volcano from above.</p>
+          <button class="text-button detail-button" data-title="Helicopter Rides" data-detail="Useful for visitors seeking premium experiences. Final design should add provider links and booking details.">View details</button>
+        </article>
+        <article class="info-card" data-category="nightlife culture">
+          <span class="card-icon">🍻</span>
+          <h3>Merriton Landing Nightlife</h3>
+          <p>Visit pubs, the microbrewery, dance club, arcade, galleries, and bowling.</p>
+          <button class="text-button detail-button" data-title="Merriton Landing Nightlife" data-detail="Best for travelers who want evening activities. Final design should clarify alcohol service hours and transportation options.">View details</button>
+        </article>
+      </div>
+      <div class="section-navigation">
+        <a class="button secondary small" href="#home">Back to Home</a>
+        <a class="button primary small" href="#book">Plan or Book</a>
+      </div>
+    </section>
+
+    <section class="section split-section" id="stay" aria-labelledby="stayTitle">
+      <div class="section-heading left-align">
+        <p class="eyebrow">Stay options</p>
+        <h2 id="stayTitle">Where to stay</h2>
+        <p>Taniti offers options for many budgets, from an inexpensive hostel to a four-star resort, hotels, and bed and breakfasts.</p>
+      </div>
+
+      <div class="stacked-cards">
+        <article class="horizontal-card">
+          <div>
+            <h3>Hotels and Resort</h3>
+            <p>Best match for first-time visitors, families, and travelers who want familiar booking options.</p>
+          </div>
+          <button class="button small secondary detail-button" data-title="Hotels and Resort" data-detail="Hotel options are prominent because survey responses showed hotels as a common accommodation choice. In the final design, this section should include prices, availability, amenities, and booking links.">Details</button>
+        </article>
+        <article class="horizontal-card">
+          <div>
+            <h3>Bed and Breakfasts</h3>
+            <p>Good for visitors who prefer smaller stays and local hospitality.</p>
+          </div>
+          <button class="button small secondary detail-button" data-title="Bed and Breakfasts" data-detail="This section supports travelers who want a more personal experience. Add neighborhood, breakfast details, and inspection information in the final design.">Details</button>
+        </article>
+        <article class="horizontal-card">
+          <div>
+            <h3>Hostel and Budget Stay</h3>
+            <p>Useful for short stays, solo travelers, and budget-focused visitors.</p>
+          </div>
+          <button class="button small secondary detail-button" data-title="Hostel and Budget Stay" data-detail="This helps visitors compare low-cost lodging. Final design should include shared room details, safety notes, and map placement.">Details</button>
+        </article>
+        <article class="horizontal-card">
+          <div>
+            <h3>Private Homes and Condos</h3>
+            <p>Better for longer stays, groups, families, and repeat visitors.</p>
+          </div>
+          <button class="button small secondary detail-button" data-title="Private Homes and Condos" data-detail="This supports travelers who need more room. Final design should include location, cleaning policies, and transportation proximity.">Details</button>
+        </article>
+      </div>
+      <div class="section-navigation">
+        <a class="button secondary small" href="#home">Back to Home</a>
+        <a class="button primary small" href="#book">Plan or Book</a>
+      </div>
+    </section>
+
+    <section class="section" id="food" aria-labelledby="foodTitle">
+      <div class="section-heading">
+        <p class="eyebrow">Food and basics</p>
+        <h2 id="foodTitle">Restaurants and groceries</h2>
+        <p>Help visitors quickly understand food options, grocery access, and convenience needs.</p>
+      </div>
+
+      <div class="card-grid three">
+        <article class="info-card">
+          <span class="card-icon">🐟</span>
+          <h3>Local Fish and Rice</h3>
+          <p>Five restaurants serve mostly local fish and rice for visitors seeking local flavor.</p>
+        </article>
+        <article class="info-card">
+          <span class="card-icon">🍔</span>
+          <h3>American and Pan-Asian Meals</h3>
+          <p>Visitors can also find American-style and Pan-Asian restaurant options.</p>
+        </article>
+        <article class="info-card">
+          <span class="card-icon">🛒</span>
+          <h3>Groceries and 24-Hour Store</h3>
+          <p>Two supermarkets, two small grocery stores, and one 24-hour convenience store support daily needs.</p>
+        </article>
+      </div>
+      <div class="section-navigation">
+        <a class="button secondary small" href="#home">Back to Home</a>
+        <a class="button primary small" href="#book">Plan or Book</a>
+      </div>
+    </section>
+
+    <section class="section split-section reverse" id="transportation" aria-labelledby="transportationTitle">
+      <div class="section-heading left-align">
+        <p class="eyebrow">Getting there and around</p>
+        <h2 id="transportationTitle">Transportation</h2>
+        <p>Visitors can arrive by air or cruise ship, then use buses, taxis, rental cars, bikes, or walkable areas near Taniti City and Merriton Landing.</p>
+      </div>
+
+      <div class="transport-list">
+        <button class="transport-item detail-button" data-title="Airport Arrival" data-detail="Taniti is served by a small airport that accommodates small jets and propeller planes. The airport is expanding for larger jets in future years.">
+          <span>✈️</span>
+          <strong>Airport arrival</strong>
+          <small>Small airport with expansion planned</small>
+        </button>
+        <button class="transport-item detail-button" data-title="Cruise Arrival" data-detail="Some visitors arrive on a small cruise ship that docks in Yellow Leaf Bay for one night per week.">
+          <span>🚢</span>
+          <strong>Cruise arrival</strong>
+          <small>One-night weekly docking at Yellow Leaf Bay</small>
+        </button>
+        <button class="transport-item detail-button" data-title="Public and Private Bus" data-detail="Public buses serve Taniti City from 5 a.m. to 11 p.m. daily. Private buses serve other parts of the island.">
+          <span>🚌</span>
+          <strong>Bus service</strong>
+          <small>Public buses in Taniti City, private buses elsewhere</small>
+        </button>
+        <button class="transport-item detail-button" data-title="Taxi and Rental Car" data-detail="Taxis are available in Taniti City. Rental cars are available from a local agency near the airport.">
+          <span>🚗</span>
+          <strong>Taxi and rental car</strong>
+          <small>Useful for airport transfers and island travel</small>
+        </button>
+        <button class="transport-item detail-button" data-title="Walking and Bikes" data-detail="Taniti City is flat and walkable. Bikes and helmets are available from vendors, and helmets are required by law.">
+          <span>🚲</span>
+          <strong>Walk or bike</strong>
+          <small>Best near Taniti City and Merriton Landing</small>
+        </button>
+      </div>
+      <div class="section-navigation">
+        <a class="button secondary small" href="#home">Back to Home</a>
+        <a class="button primary small" href="#book">Plan or Book</a>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq" aria-labelledby="faqTitle">
+      <div class="section-heading">
+        <p class="eyebrow">Before you go</p>
+        <h2 id="faqTitle">Frequently requested information</h2>
+        <p>Clear answers reduce confusion and help visitors plan safely.</p>
+      </div>
+
+      <div class="accordion" id="faqAccordion">
+        <article class="faq-item">
+          <button class="faq-question" aria-expanded="false">What currency does Taniti use?</button>
+          <div class="faq-answer">
+            <p>Taniti uses the U.S. dollar. Many businesses also accept euros and yen, and several banks facilitate currency exchange.</p>
+          </div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" aria-expanded="false">Are power outlets the same as in the United States?</button>
+          <div class="faq-answer">
+            <p>Power outlets are 120 volts, the same as in the United States.</p>
+          </div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" aria-expanded="false">Is Taniti safe for tourists?</button>
+          <div class="faq-answer">
+            <p>Violent crime is very rare. As tourism increases, visitors should still watch for pickpocketing and petty crime.</p>
+          </div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" aria-expanded="false">What medical care is available?</button>
+          <div class="faq-answer">
+            <p>Taniti has one hospital and several clinics. The hospital has many multilingual employees.</p>
+          </div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" aria-expanded="false">Will attractions close on holidays?</button>
+          <div class="faq-answer">
+            <p>Taniti has many national holidays, and some attractions and restaurants close on holidays. Visitors should plan ahead.</p>
+          </div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" aria-expanded="false">Can visitors buy alcohol anytime?</button>
+          <div class="faq-answer">
+            <p>Alcohol is not served or sold between midnight and 9:00 a.m. The drinking age is 18.</p>
+          </div>
+        </article>
+      </div>
+      <div class="section-navigation">
+        <a class="button secondary small" href="#home">Back to Home</a>
+        <a class="button primary small" href="#book">Plan or Book</a>
+      </div>
+    </section>
+
+    <section class="section booking-section" id="book" aria-labelledby="bookTitle">
+      <div class="booking-card">
+        <div>
+          <p class="eyebrow">Prototype booking hub</p>
+          <h2 id="bookTitle">Ready to plan your Taniti visit?</h2>
+          <p>Select a planning option. In the final website, these buttons would connect to real booking pages, lodging providers, activity vendors, and travel information.</p>
+        </div>
+        <div class="booking-actions">
+          <button class="button primary detail-button" data-title="Book Lodging" data-detail="Prototype action: This would link visitors to hotels, bed and breakfasts, private homes, condos, hostels, and the resort.">Book Lodging</button>
+          <button class="button secondary detail-button" data-title="Book Activities" data-detail="Prototype action: This would link visitors to activity pages for beaches, tours, rainforest hikes, snorkeling, zip-lining, and more.">Book Activities</button>
+          <button class="button secondary detail-button" data-title="Plan Transportation" data-detail="Prototype action: This would help visitors compare airport transfers, rental cars, buses, taxis, bikes, and walking-friendly areas.">Plan Transportation</button>
+          <a class="button secondary" href="#home">Back to Home</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>Visit Taniti</strong>
+      <p>D479 HJN1 interactive tourism website prototype.</p>
+    </div>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <div class="modal" id="detailModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close="modal"></div>
+    <div class="modal-panel">
+      <button class="modal-close" data-close="modal" aria-label="Close details">×</button>
+      <p class="eyebrow">Prototype details</p>
+      <h2 id="modalTitle">Details</h2>
+      <p id="modalDetail">Details will appear here.</p>
+      <a class="button primary" href="#book" data-close="modal">Continue to booking hub</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
